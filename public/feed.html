@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse — Feed</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <div class="topbar">
+    <div class="logo"><span class="logo-dot"></span>Pulse</div>
+    <div class="nav-links">
+      <button class="nav-link active" data-scope="all">Feed</button>
+      <button class="nav-link" data-scope="following">Following</button>
+      <a class="nav-link" id="profileLink" href="/profile.html">Profile</a>
+      <button class="nav-link" id="logoutBtn">Log out</button>
+    </div>
+  </div>
+
+  <div class="main-grid">
+    <aside class="sidebar">
+      <div class="sidebar-card sidebar-profile" id="sidebarProfile">
+        <div class="loading-hint">Loading...</div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="composer">
+        <textarea id="postContent" placeholder="What's on your mind?" maxlength="500"></textarea>
+        <div class="composer-footer">
+          <span class="char-count" id="charCount">0 / 500</span>
+          <button class="btn btn-primary" id="postBtn">Post</button>
+        </div>
+      </div>
+
+      <div id="feedContainer">
+        <div class="loading-hint">Loading feed...</div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="/js/api.js"></script>
+<script src="/js/feed.js"></script>
+</body>
+</html>

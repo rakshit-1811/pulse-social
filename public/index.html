@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse — Sign in</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="auth-shell">
+  <div class="auth-card">
+    <div class="logo"><span class="logo-dot"></span>Pulse</div>
+    <div class="auth-subtitle" id="subtitle">Sign in to see what's happening</div>
+
+    <div class="form-error" id="formError"></div>
+
+    <!-- Login form -->
+    <form id="loginForm">
+      <div class="field">
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" required autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" required autocomplete="current-password">
+      </div>
+      <button type="submit" class="btn btn-primary">Sign in</button>
+    </form>
+
+    <!-- Register form -->
+    <form id="registerForm" style="display:none">
+      <div class="field">
+        <label for="regDisplayName">Display name</label>
+        <input type="text" id="regDisplayName" required maxlength="60">
+      </div>
+      <div class="field">
+        <label for="regUsername">Username</label>
+        <input type="text" id="regUsername" required maxlength="20" pattern="[a-zA-Z0-9_]{3,20}" title="3-20 characters: letters, numbers, underscores">
+      </div>
+      <div class="field">
+        <label for="regEmail">Email</label>
+        <input type="email" id="regEmail" required autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="regPassword">Password</label>
+        <input type="password" id="regPassword" required minlength="6" autocomplete="new-password">
+      </div>
+      <button type="submit" class="btn btn-primary">Create account</button>
+    </form>
+
+    <div class="auth-switch">
+      <span id="switchPrompt">Don't have an account? <a href="#" id="switchToRegister">Sign up</a></span>
+    </div>
+  </div>
+</div>
+
+<script src="/js/api.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

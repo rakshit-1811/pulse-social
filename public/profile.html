@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse — Profile</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="app-shell">
+  <div class="topbar">
+    <div class="logo"><span class="logo-dot"></span>Pulse</div>
+    <div class="nav-links">
+      <a class="nav-link" href="/feed.html">Feed</a>
+      <a class="nav-link" href="/feed.html">Following</a>
+      <button class="nav-link active">Profile</button>
+      <button class="nav-link" id="logoutBtn">Log out</button>
+    </div>
+  </div>
+
+  <div id="profileHeader" class="profile-header">
+    <div class="loading-hint">Loading profile...</div>
+  </div>
+
+  <div id="editSection" style="display:none" class="sidebar-card">
+    <div class="field">
+      <label for="editDisplayName">Display name</label>
+      <input type="text" id="editDisplayName" maxlength="60">
+    </div>
+    <div class="field">
+      <label for="editBio">Bio</label>
+      <textarea id="editBio" maxlength="280" rows="3"></textarea>
+    </div>
+    <button class="btn btn-primary" id="saveProfileBtn">Save changes</button>
+    <button class="btn btn-outline" id="cancelEditBtn">Cancel</button>
+  </div>
+
+  <div class="nav-links" style="margin-bottom:16px">
+    <button class="nav-link active" data-tab="posts">Posts</button>
+    <button class="nav-link" data-tab="followers">Followers</button>
+    <button class="nav-link" data-tab="following">Following</button>
+  </div>
+
+  <div id="tabContent">
+    <div class="loading-hint">Loading...</div>
+  </div>
+</div>
+
+<script src="/js/api.js"></script>
+<script src="/js/profile.js"></script>
+</body>
+</html>
